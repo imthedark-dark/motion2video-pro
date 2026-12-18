@@ -1,5 +1,5 @@
 // Isolated from AGP: scanner dependencies cannot change the app build classpath.
-plugins { id("org.owasp.dependencycheck") version "13.0.0" }
+plugins { id("org.owasp.dependencycheck") version "13.1.0" }
 repositories { mavenCentral() }
 dependencyCheck {
     scanSet.from("../../build/security-dependencies", "../../app/src/main/assets")
