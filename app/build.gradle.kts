@@ -57,7 +57,7 @@ android {
 }
 
 dependencies {
-    implementation("androidx.core:core:1.13.1")
+    implementation("androidx.core:core:1.20.0")
     // Already present at runtime via lifecycle-runtime; explicit compile visibility
     // lets lint resolve the receiver whose exported=false override we retain.
     implementation("androidx.profileinstaller:profileinstaller:1.3.0")
